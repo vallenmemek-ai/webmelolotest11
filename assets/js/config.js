@@ -1,0 +1,1 @@
+const BASE_URL = "https://melolo-api-azure.vercel.app/api/melolo";
